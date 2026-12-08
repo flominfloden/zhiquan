@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ringfall-site.pages.dev/sitemap.xml
+Sitemap: https://flominfloden.github.io/zhiquan/sitemap.xml

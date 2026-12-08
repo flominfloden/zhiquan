@@ -1,4 +1,4 @@
-﻿/* ============================================================
+/* ============================================================
    RINGFALL 官网样式
    设计语言：冷调工业极简 / 单一余烬橙 / 直角 / 粗颗粒图像
    所有可调参数集中在下面的 :root，改颜色和字号只改这里
@@ -36,16 +36,16 @@
 
 /* ---------- 设计令牌 ---------- */
 :root {
-  --ink: #0A0B0D;
-  --ink-2: #101216;
-  --ink-3: #16181D;
+  --ink: #0A0C10;
+  --ink-2: #101319;
+  --ink-3: #171B22;
   --line: rgba(232, 228, 220, 0.12);
   --line-strong: rgba(232, 228, 220, 0.26);
-  --bone: #EDE9E1;
-  --muted: #969AA2;
-  --ember: #E4471F;
-  --ember-bright: #F1552A;
-  --ember-veil: rgba(228, 71, 31, 0.12);
+  --bone: #EAE7E0;
+  --muted: #8C929B;
+  --accent: #F4C13D;
+  --accent-bright: #FFD35C;
+  --accent-veil: rgba(244, 193, 61, 0.10);
 
   --font-display: 'Anton', 'Arial Narrow', 'Haettenschweiler', system-ui, sans-serif;
   --font-cond: 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif;
@@ -83,7 +83,7 @@ ol { padding: 0; list-style: none; }
 a { color: inherit; }
 
 :focus-visible {
-  outline: 2px solid var(--ember);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
@@ -92,7 +92,7 @@ a { color: inherit; }
   left: -9999px;
   top: 0;
   z-index: 100;
-  background: var(--ember);
+  background: var(--accent);
   color: var(--ink);
   padding: 12px 18px;
   font-weight: 600;
@@ -124,7 +124,7 @@ a { color: inherit; }
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--ember);
+  color: var(--accent);
   margin-bottom: 18px;
 }
 
@@ -141,8 +141,8 @@ a { color: inherit; }
   border-bottom: 1px solid var(--line-strong);
   transition: border-color 0.18s ease, color 0.18s ease;
 }
-.link-arrow span { color: var(--ember); transition: transform 0.18s ease; }
-.link-arrow:hover { border-color: var(--ember); }
+.link-arrow span { color: var(--accent); transition: transform 0.18s ease; }
+.link-arrow:hover { border-color: var(--accent); }
 .link-arrow:hover span { transform: translateX(4px); }
 
 /* ---------- 按钮 ---------- */
@@ -164,8 +164,8 @@ a { color: inherit; }
   transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease,
     transform 0.1s ease;
 }
-.btn--primary { background: var(--ember); color: #0A0B0D; }
-.btn--primary:hover { background: var(--ember-bright); }
+.btn--primary { background: var(--accent); color: #0A0B0D; }
+.btn--primary:hover { background: var(--accent-bright); }
 .btn--ghost {
   background: transparent;
   color: var(--bone);
@@ -206,7 +206,7 @@ a { color: inherit; }
 .brand__mark {
   width: 10px;
   height: 10px;
-  background: var(--ember);
+  background: var(--accent);
   flex: none;
 }
 .nav__links {
@@ -222,7 +222,7 @@ a { color: inherit; }
   border-bottom: 1px solid transparent;
   transition: color 0.16s ease, border-color 0.16s ease;
 }
-.nav__links a:hover { color: var(--bone); border-color: var(--ember); }
+.nav__links a:hover { color: var(--bone); border-color: var(--accent); }
 .nav__inner > .btn { margin-left: 8px; }
 
 /* ---------- 首屏 ---------- */
@@ -238,7 +238,7 @@ a { color: inherit; }
   position: absolute;
   inset: 0;
   z-index: -2;
-  background: url('../img/hero-ring.jpg') center 38% / cover no-repeat;
+  background: url('../img/hero-tactical.jpg') center 42% / cover no-repeat;
 }
 .hero__scrim {
   position: absolute;
@@ -254,28 +254,43 @@ a { color: inherit; }
   width: var(--page);
   margin-inline: auto;
 }
+.hero__frame {
+  position: absolute;
+  inset: clamp(14px, 2.2vw, 30px);
+  z-index: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(244, 193, 61, 0.55) 0 0) left top / 28px 1px no-repeat,
+    linear-gradient(rgba(244, 193, 61, 0.55) 0 0) left top / 1px 28px no-repeat,
+    linear-gradient(rgba(244, 193, 61, 0.55) 0 0) right top / 28px 1px no-repeat,
+    linear-gradient(rgba(244, 193, 61, 0.55) 0 0) right top / 1px 28px no-repeat,
+    linear-gradient(rgba(244, 193, 61, 0.55) 0 0) left bottom / 28px 1px no-repeat,
+    linear-gradient(rgba(244, 193, 61, 0.55) 0 0) left bottom / 1px 28px no-repeat,
+    linear-gradient(rgba(244, 193, 61, 0.55) 0 0) right bottom / 28px 1px no-repeat,
+    linear-gradient(rgba(244, 193, 61, 0.55) 0 0) right bottom / 1px 28px no-repeat;
+}
 .hero__title {
   display: block;
-  font-family: var(--font-display);
-  font-weight: 400;
-  line-height: 0.84;
-  letter-spacing: -0.015em;
   color: var(--bone);
-  text-transform: uppercase;
-}
-.hero__title-latin {
-  display: block;
-  font-size: clamp(58px, 12.4vw, 176px);
-  margin-left: -0.02em;
 }
 .hero__title-cn {
   display: block;
-  margin-top: clamp(10px, 1.4vw, 18px);
   font-family: var(--font-sans);
-  font-size: clamp(20px, 2.6vw, 34px);
-  font-weight: 600;
-  letter-spacing: 0.52em;
-  color: var(--bone);
+  font-weight: 800;
+  font-size: clamp(68px, 13.5vw, 184px);
+  line-height: 0.94;
+  letter-spacing: 0.06em;
+  text-indent: 0.02em;
+}
+.hero__title-latin {
+  display: block;
+  margin-top: clamp(12px, 1.6vw, 22px);
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(20px, 3vw, 40px);
+  line-height: 1;
+  letter-spacing: 0.26em;
+  color: var(--accent);
 }
 .hero__sub {
   margin-top: clamp(20px, 2.6vw, 30px);
@@ -398,7 +413,8 @@ a { color: inherit; }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(10, 11, 13, 0.1) 30%, rgba(10, 11, 13, 0.94) 100%);
+  background: linear-gradient(180deg, rgba(10, 12, 16, 0.22) 0%, rgba(10, 12, 16, 0.62) 52%,
+      rgba(10, 12, 16, 0.97) 100%);
 }
 .bento__body {
   position: relative;
@@ -413,7 +429,7 @@ a { color: inherit; }
   font-family: var(--font-display);
   font-size: clamp(56px, 7vw, 96px);
   line-height: 0.86;
-  color: var(--ember);
+  color: var(--accent);
 }
 .stat__label {
   font-family: var(--font-mono);
@@ -463,7 +479,92 @@ a { color: inherit; }
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.06em;
-  color: var(--ember);
+  color: var(--accent);
+  margin-top: 4px;
+}
+
+/* ---------- 干员档案 ---------- */
+.operators {
+  border-top: 1px solid var(--line);
+  padding: var(--section) 0;
+}
+.operators__head,
+.opgrid {
+  width: var(--page);
+  margin-inline: auto;
+}
+.operators__head { margin-bottom: clamp(28px, 3.4vw, 48px); }
+.operators__note { margin-top: 16px; }
+.opgrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.op {
+  background: var(--ink-2);
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+.op__art {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 80% at 50% 112%, rgba(244, 193, 61, 0.12), transparent 62%),
+    repeating-linear-gradient(135deg, rgba(234, 231, 224, 0.055) 0 1px, transparent 1px 11px),
+    var(--ink-3);
+  border-bottom: 1px solid var(--line);
+}
+.op__art::after {
+  content: '';
+  position: absolute;
+  inset: 14px;
+  border: 1px dashed rgba(234, 231, 224, 0.22);
+}
+.op__art::before {
+  content: attr(data-op);
+  position: absolute;
+  right: 16px;
+  bottom: 4px;
+  font-family: var(--font-display);
+  font-size: clamp(64px, 6vw, 92px);
+  line-height: 1;
+  color: rgba(234, 231, 224, 0.07);
+  letter-spacing: 0.02em;
+}
+.op__slot {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(234, 231, 224, 0.42);
+}
+.op__meta {
+  padding: clamp(16px, 1.6vw, 22px);
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+.op__no {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+}
+.op__name { font-size: 20px; font-weight: 600; }
+.op__role {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+.op__desc {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.72;
   margin-top: 4px;
 }
 
@@ -495,8 +596,8 @@ a { color: inherit; }
 }
 .roadmap__what { font-size: 17px; font-weight: 600; }
 .roadmap__desc { color: var(--muted); font-size: 15px; }
-.roadmap__row.is-now .roadmap__when { color: var(--ember); }
-.roadmap__row.is-now .roadmap__what { color: var(--ember); }
+.roadmap__row.is-now .roadmap__when { color: var(--accent); }
+.roadmap__row.is-now .roadmap__what { color: var(--accent); }
 .roadmap__row.is-done .roadmap__what { color: var(--bone); }
 .roadmap__row.is-done .roadmap__desc { color: #7E838B; }
 
@@ -505,7 +606,7 @@ a { color: inherit; }
   border-top: 1px solid var(--line);
   padding: var(--section) 0;
   background:
-    radial-gradient(120% 90% at 12% 120%, var(--ember-veil) 0%, transparent 62%),
+    radial-gradient(120% 90% at 12% 120%, var(--accent-veil) 0%, transparent 62%),
     var(--ink);
 }
 .subscribe__inner {
@@ -543,8 +644,8 @@ a { color: inherit; }
 }
 .form__input::placeholder { color: #6F747C; }
 .form__input:hover { border-color: rgba(232, 228, 220, 0.42); }
-.form__input:focus { border-color: var(--ember); outline: none; }
-.form__input:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+.form__input:focus { border-color: var(--accent); outline: none; }
+.form__input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .form__help {
   margin-top: 12px;
   font-size: 13px;
@@ -554,7 +655,7 @@ a { color: inherit; }
   margin-top: 8px;
   font-size: 13px;
   font-weight: 600;
-  color: var(--ember-bright);
+  color: var(--accent-bright);
   min-height: 20px;
 }
 
@@ -608,6 +709,7 @@ a { color: inherit; }
   .world__text { position: static; }
   .world__plates .plate:nth-child(2) { width: 100%; }
   .rail { grid-template-columns: repeat(2, 1fr); }
+  .opgrid { grid-template-columns: repeat(2, 1fr); }
   .specs__grid { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -628,8 +730,9 @@ a { color: inherit; }
   :root { --page: min(1400px, 100% - 40px); }
   .hero { padding-top: 108px; min-height: 92svh; }
   .hero__art { background-position: 56% 42%; }
-  .hero__title-cn { letter-spacing: 0.4em; }
+  .hero__title-cn { letter-spacing: 0.04em; }
   .rail { grid-template-columns: 1fr; }
+  .opgrid { grid-template-columns: 1fr; }
   .bento { grid-template-columns: 1fr; }
   .bento__cell--hero,
   .bento__cell--stat { grid-column: span 1; }

@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RINGFALL 环陨 | 官方站点</title>
-<meta name="description" content="《RINGFALL 环陨》是一款双人生存作品。轨道环断裂第 47 年，带上提灯回到灰原。2027 冬季登陆 PC 与主机。">
-<link rel="canonical" href="https://ringfall-site.pages.dev/">
+<title>制权 ZHIQUAN | 官方站点</title>
+<meta name="description" content="《制权》是一款二次元现代战争题材的战术小队即时指挥游戏。2031 年海峡危机，你不在战场上，你在指挥室里。2027 冬季上线。">
+<link rel="canonical" href="https://flominfloden.github.io/zhiquan/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="RINGFALL 环陨">
-<meta property="og:description" content="轨道环断裂第 47 年，带上提灯回到灰原。2027 冬季发售。">
+<meta property="og:title" content="制权 ZHIQUAN">
+<meta property="og:description" content="二次元现代战争 · 战术小队即时指挥。2027 冬季上线。">
 <meta property="og:image" content="assets/img/og-cover.jpg">
-<meta name="theme-color" content="#0A0B0D">
+<meta name="theme-color" content="#0A0C10">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
@@ -23,17 +23,18 @@
 
 <header class="nav" id="nav">
   <div class="nav__inner">
-    <a class="brand" href="#top" aria-label="RINGFALL 首页">
+    <a class="brand" href="#top" aria-label="制权 首页">
       <span class="brand__mark" aria-hidden="true"></span>
-      <span class="brand__text">RINGFALL</span>
+      <span class="brand__text">制权 ZHIQUAN</span>
     </a>
     <nav class="nav__links" aria-label="主导航">
-      <a href="#world">世界观</a>
+      <a href="#world">世界</a>
       <a href="#play">玩法</a>
-      <a href="#factions">阵营</a>
+      <a href="#units">部队</a>
+      <a href="#operators">干员</a>
       <a href="#roadmap">路线图</a>
     </nav>
-    <a class="btn btn--primary btn--sm" href="#subscribe">加入愿望单</a>
+    <a class="btn btn--primary btn--sm" href="#subscribe">预约首测</a>
   </div>
 </header>
 
@@ -41,53 +42,54 @@
 
   <!-- ============ 首屏 ============ -->
   <section class="hero" id="top">
-    <div class="hero__art" role="img" aria-label="灰原尽头的断裂轨道环"></div>
+    <div class="hero__art" role="img" aria-label="海峡战场态势图，雷达圈与目标锁定框"></div>
     <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__frame" aria-hidden="true"></div>
     <div class="hero__body">
-      <p class="eyebrow">首曝 · 2027 冬季</p>
+      <p class="eyebrow">首曝 · 2031 海峡危机 · 2027 冬季上线</p>
       <h1 class="hero__title">
-        <span class="hero__title-latin">RINGFALL</span>
-        <span class="hero__title-cn">环陨</span>
+        <span class="hero__title-cn">制权</span>
+        <span class="hero__title-latin">ZHIQUAN</span>
       </h1>
-      <p class="hero__sub">轨道环断裂第 47 年。带上提灯走回灰原，把名字重新刻在名单上。单人 / 双人协作生存。</p>
+      <p class="hero__sub">二次元现代战争，战术小队即时指挥。你不在战场上，你在那间指挥室里。</p>
       <div class="hero__cta">
-        <a class="btn btn--primary" href="#subscribe">加入愿望单</a>
+        <a class="btn btn--primary" href="#subscribe">预约首测</a>
         <a class="btn btn--ghost" href="#world">看世界观</a>
       </div>
     </div>
   </section>
 
   <!-- ============ 规格条 ============ -->
-  <section class="specs" aria-label="发售信息">
+  <section class="specs" aria-label="上线信息">
     <dl class="specs__grid">
-      <div class="specs__item"><dt>平台</dt><dd>PC · PS5 · Xbox Series X|S</dd></div>
-      <div class="specs__item"><dt>发售</dt><dd>2027 冬季</dd></div>
-      <div class="specs__item"><dt>模式</dt><dd>单人 / 双人协作</dd></div>
+      <div class="specs__item"><dt>平台</dt><dd>PC · 移动端</dd></div>
+      <div class="specs__item"><dt>上线</dt><dd>2027 冬季</dd></div>
+      <div class="specs__item"><dt>模式</dt><dd>单人战役 · 多人协同</dd></div>
       <div class="specs__item"><dt>语言</dt><dd>简中 · 繁中 · EN · JP</dd></div>
     </dl>
   </section>
 
-  <!-- ============ 世界观 ============ -->
+  <!-- ============ 世界 ============ -->
   <section class="world" id="world">
     <div class="world__text reveal">
-      <h2 class="h2">天上的断口，是我们唯一的地图。</h2>
-      <p class="body">环体在一夜之间裂成三段。落下的碎块把大陆犁出深沟，也让埋在冰层下的旧设备重新见光。活下来的人学会了读天：断口指向哪边，明天的风就从哪边来。</p>
-      <p class="body">你是第七批回归者。任务只有一句：在灰原上点亮七座中继灯，把断开的地面网络重新接起来。灯亮之前，没人知道你还活着。</p>
-      <a class="link-arrow" href="#play">看这套世界怎么变成玩法<span aria-hidden="true">→</span></a>
+      <h2 class="h2">制空权、制海权，最后都归到一个词：制权。</h2>
+      <p class="body">2031 年，海峡上空的卫星在一夜之间全部失联。没有情报的一方先输，这句话在三十天里被验证了四次。</p>
+      <p class="body">你指挥一支混编小队：角色各有专业，载具和无人机是你的延伸。命令下去有延迟，代价立刻回来。赢的方法只有一种：比对面早八秒看懂战场。</p>
+      <a class="link-arrow" href="#play">看这套设定怎么变成玩法<span aria-hidden="true">→</span></a>
       <div class="dossier">
-        <div><span>回归批次</span><span>07</span></div>
-        <div><span>中继灯目标</span><span>7 座</span></div>
-        <div><span>灰原已知存活</span><span>12 人</span></div>
+        <div><span>危机代号</span><span>S-2031</span></div>
+        <div><span>交战区</span><span>海峡东岸 41 公里</span></div>
+        <div><span>参战部队</span><span>12 支</span></div>
       </div>
     </div>
     <div class="world__plates">
       <figure class="plate reveal">
-        <img src="assets/img/plate-horizon.jpg" alt="灰原远处的桅杆与余烬天光" width="2000" height="1050" loading="lazy" decoding="async">
-        <figcaption class="plate__cap">灰原东部 · 07 区 · 观测站旧址</figcaption>
+        <img src="assets/img/plate-contour.jpg" alt="海峡东岸等高线作战图与进攻路线" width="1600" height="1200" loading="lazy" decoding="async">
+        <figcaption class="plate__cap">SECTOR 04 · 东岸等高线 · 进攻路线已标注</figcaption>
       </figure>
       <figure class="plate reveal">
-        <img src="assets/img/plate-ring.jpg" alt="环体断面结构上的余烬裂缝" width="1600" height="1200" loading="lazy" decoding="async">
-        <figcaption class="plate__cap">环体断面 · 内部照明仍在工作</figcaption>
+        <img src="assets/img/plate-ops.jpg" alt="指挥室态势面板：柱状统计、波形与地图分区" width="1600" height="1000" loading="lazy" decoding="async">
+        <figcaption class="plate__cap">指挥室 · 态势板 · 每秒刷新一次</figcaption>
       </figure>
     </div>
   </section>
@@ -95,61 +97,115 @@
   <!-- ============ 玩法 ============ -->
   <section class="play" id="play">
     <div class="play__head reveal">
-      <h2 class="h2">三件事，决定你能不能活到天亮。</h2>
+      <h2 class="h2">四件事，决定你能不能把制权握在手里。</h2>
     </div>
     <div class="bento">
       <article class="bento__cell bento__cell--hero reveal">
-        <img class="bento__img" src="assets/img/plate-echo.jpg" alt="灰原上的信号回波" width="1400" height="1400" loading="lazy" decoding="async">
+        <img class="bento__img" src="assets/img/plate-radar.jpg" alt="战场雷达扫描图" width="1400" height="1400" loading="lazy" decoding="async">
         <div class="bento__body">
-          <h3 class="h3">提灯系统</h3>
-          <p class="body body--sm">灯是氧气，也是坐标。灯油烧完之前你必须找到下一个补给点；但灯亮着，也会把三十公里内的东西引过来。</p>
+          <h3 class="h3">实时战术指挥</h3>
+          <p class="body body--sm">地图一直在动，你下的每道命令都要 3 到 8 秒才到前线。敌人不等你，队友也不等。</p>
         </div>
       </article>
       <article class="bento__cell reveal">
-        <h3 class="h3">每 6 小时，天会掉东西</h3>
-        <p class="body body--sm">环体碎块持续坠落，地形、路线与资源点会跟着改。你的地图永远是上一班人的地图。</p>
+        <h3 class="h3">角色 × 载具混编</h3>
+        <p class="body body--sm">技能不是大招，是战术资源。步兵能压住一条街，但开不了路，除非你先叫来那辆车。</p>
       </article>
       <article class="bento__cell reveal">
-        <h3 class="h3">两个人的灯</h3>
-        <p class="body body--sm">双人协作共享同一份灯油与同一张地图。分开走得更快，一起走得更远，自己选。</p>
+        <h3 class="h3">模块化改装</h3>
+        <p class="body body--sm">同一把枪，换三种模块就是三种战法。改装单会带进战场，也会带进你的失误里。</p>
       </article>
       <article class="bento__cell bento__cell--stat reveal">
-        <p class="stat__num">47</p>
-        <p class="stat__label">断裂后第 47 年，第七批回归者出发</p>
+        <p class="stat__num">8</p>
+        <p class="stat__label">命令最长传输延迟（秒）。这八秒里，前线只有它自己的判断</p>
       </article>
     </div>
   </section>
 
-  <!-- ============ 阵营 ============ -->
-  <section class="factions" id="factions">
+  <!-- ============ 部队 ============ -->
+  <section class="factions" id="units">
     <div class="factions__head reveal">
-      <h2 class="h2">灰原上没有中立者。</h2>
-      <p class="body body--sm factions__note">四条主线，四种对"活下去"的解释。它们的关系会在正式版里继续变化。</p>
+      <h2 class="h2">四支部队，四种打法。</h2>
+      <p class="body body--sm factions__note">同一张地图，换一支部队就是另一种解法。战役里它们会同时出现。</p>
     </div>
     <div class="rail" role="list">
       <article class="card reveal" role="listitem">
-        <img class="card__mark" src="assets/img/sigil-1.jpg" alt="提灯者徽记" width="720" height="720" loading="lazy" decoding="async">
-        <h3 class="card__name">提灯者</h3>
-        <p class="card__desc">守灯的人。把中继灯当成公共财产，也把不点灯的人当成逃兵。</p>
-        <p class="card__meta">结构 · 松散互助</p>
+        <img class="card__mark" src="assets/img/emblem-1.jpg" alt="破晓部队徽记" width="720" height="720" loading="lazy" decoding="async">
+        <h3 class="card__name">破晓</h3>
+        <p class="card__desc">第一批进入失联区的部队。擅长城市近战与建筑清剿。</p>
+        <p class="card__meta">陆战 · 突入</p>
       </article>
       <article class="card reveal" role="listitem">
-        <img class="card__mark" src="assets/img/sigil-2.jpg" alt="环务局徽记" width="720" height="720" loading="lazy" decoding="async">
-        <h3 class="card__name">环务局</h3>
-        <p class="card__desc">断裂前的管理机构残部。仍然按旧条例征税、发证、判决。</p>
-        <p class="card__meta">结构 · 层级严密</p>
+        <img class="card__mark" src="assets/img/emblem-2.jpg" alt="铁幕部队徽记" width="720" height="720" loading="lazy" decoding="async">
+        <h3 class="card__name">铁幕</h3>
+        <p class="card__desc">重装与破障。推进慢，但没人能让他们停下。</p>
+        <p class="card__meta">装甲 · 破障</p>
       </article>
       <article class="card reveal" role="listitem">
-        <img class="card__mark" src="assets/img/sigil-3.jpg" alt="拾荒帮徽记" width="720" height="720" loading="lazy" decoding="async">
-        <h3 class="card__name">灰原拾荒帮</h3>
-        <p class="card__desc">跟着坠落碎块走的一群人。碎块落在哪，市场就开在哪。</p>
-        <p class="card__meta">结构 · 按货分成</p>
+        <img class="card__mark" src="assets/img/emblem-3.jpg" alt="蓝环部队徽记" width="720" height="720" loading="lazy" decoding="async">
+        <h3 class="card__name">蓝环</h3>
+        <p class="card__desc">海空协同。负责把战场边缘往外推，也负责把人接回来。</p>
+        <p class="card__meta">海空 · 支援</p>
       </article>
       <article class="card reveal" role="listitem">
-        <img class="card__mark" src="assets/img/sigil-4.jpg" alt="沉钟教团徽记" width="720" height="720" loading="lazy" decoding="async">
-        <h3 class="card__name">沉钟教团</h3>
-        <p class="card__desc">相信环体断裂是一次审判。他们记录每一次坠落，从不阻拦。</p>
-        <p class="card__meta">结构 · 记录者联盟</p>
+        <img class="card__mark" src="assets/img/emblem-4.jpg" alt="白鸦部队徽记" width="720" height="720" loading="lazy" decoding="async">
+        <h3 class="card__name">白鸦</h3>
+        <p class="card__desc">电子对抗与侦察。他们先到场，你们才看得见战场。</p>
+        <p class="card__meta">电子 · 侦察</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 干员 ============ -->
+  <section class="operators" id="operators">
+    <div class="operators__head reveal">
+      <h2 class="h2">干员档案。</h2>
+      <p class="body body--sm operators__note">每名干员有自己的专业、习惯和拒绝执行的事。以下为首批公开档案，立绘位已预留。</p>
+    </div>
+    <div class="opgrid">
+      <article class="op reveal">
+        <div class="op__art" data-op="01" role="img" aria-label="干员立绘位（待补官方美术）">
+          <span class="op__slot">立绘 3:4</span>
+        </div>
+        <div class="op__meta">
+          <p class="op__no">OP-01</p>
+          <h3 class="op__name">霜序</h3>
+          <p class="op__role">突击手</p>
+          <p class="op__desc">城市近距离作战。习惯在命令到达之前就位。</p>
+        </div>
+      </article>
+      <article class="op reveal">
+        <div class="op__art" data-op="02" role="img" aria-label="干员立绘位（待补官方美术）">
+          <span class="op__slot">立绘 3:4</span>
+        </div>
+        <div class="op__meta">
+          <p class="op__no">OP-02</p>
+          <h3 class="op__name">铁砧</h3>
+          <p class="op__role">重装 · 破障</p>
+          <p class="op__desc">扛得住，也拆得开。她不谈判，她只负责让门变成洞。</p>
+        </div>
+      </article>
+      <article class="op reveal">
+        <div class="op__art" data-op="03" role="img" aria-label="干员立绘位（待补官方美术）">
+          <span class="op__slot">立绘 3:4</span>
+        </div>
+        <div class="op__meta">
+          <p class="op__no">OP-03</p>
+          <h3 class="op__name">汛</h3>
+          <p class="op__role">侦察 · 无人机</p>
+          <p class="op__desc">你要的那张图，她早在你开口前就放到了桌上。</p>
+        </div>
+      </article>
+      <article class="op reveal">
+        <div class="op__art" data-op="04" role="img" aria-label="干员立绘位（待补官方美术）">
+          <span class="op__slot">立绘 3:4</span>
+        </div>
+        <div class="op__meta">
+          <p class="op__no">OP-04</p>
+          <h3 class="op__name">迟钟</h3>
+          <p class="op__role">狙击</p>
+          <p class="op__desc">只在最不该开火的时候开火。至今没人质疑她这一条。</p>
+        </div>
       </article>
     </div>
   </section>
@@ -157,38 +213,38 @@
   <!-- ============ 路线图 ============ -->
   <section class="roadmap" id="roadmap">
     <div class="roadmap__head reveal">
-      <h2 class="h2">从现在到发售。</h2>
+      <h2 class="h2">从现在到上线。</h2>
     </div>
     <ol class="roadmap__list">
       <li class="roadmap__row is-done reveal">
         <span class="roadmap__when">2026 Q4</span>
-        <span class="roadmap__what">内部试玩版</span>
-        <span class="roadmap__desc">核心循环定型：提灯、坠落、地形变化。</span>
+        <span class="roadmap__what">战术原型</span>
+        <span class="roadmap__desc">指挥延迟、小队 AI、载具协同三套核心逻辑定型。</span>
       </li>
       <li class="roadmap__row is-now reveal">
         <span class="roadmap__when">2027 Q1</span>
-        <span class="roadmap__what">首曝预告 · 愿望单开放</span>
-        <span class="roadmap__desc">本页发布，开放邮件订阅与愿望单。</span>
+        <span class="roadmap__what">首曝 · 预约开启</span>
+        <span class="roadmap__desc">本页上线，开放邮箱预约与首测登记。</span>
       </li>
       <li class="roadmap__row reveal">
-        <span class="roadmap__when">2027 Q3</span>
-        <span class="roadmap__what">封闭测试</span>
-        <span class="roadmap__desc">订阅名单分批发放名额，双人协作优先。</span>
+        <span class="roadmap__when">2027 Q2</span>
+        <span class="roadmap__what">首次测试</span>
+        <span class="roadmap__desc">预约名单分批发放资格，优先多人协同玩法。</span>
       </li>
       <li class="roadmap__row reveal">
         <span class="roadmap__when">2027 冬季</span>
-        <span class="roadmap__what">正式发售</span>
-        <span class="roadmap__desc">PC 与主机同步，首发含简中。</span>
+        <span class="roadmap__what">正式上线</span>
+        <span class="roadmap__desc">PC 与移动端同步，首发含简中。</span>
       </li>
     </ol>
   </section>
 
-  <!-- ============ 订阅 ============ -->
+  <!-- ============ 预约 ============ -->
   <section class="subscribe" id="subscribe">
     <div class="subscribe__inner reveal">
       <div class="subscribe__text">
-        <h2 class="h2">先把灯点上。</h2>
-        <p class="body">留下邮箱。测试资格、开发日志、掉落日程会先发到这里，不发广告。</p>
+        <h2 class="h2">先登记你的作战编号。</h2>
+        <p class="body">留下邮箱。首测资格、开发日志、版本节点会先发到这里，不发广告。</p>
       </div>
       <form class="form" id="subForm" novalidate>
         <label class="form__label" for="email">邮箱</label>
@@ -196,7 +252,7 @@
           <input class="form__input" id="email" name="email" type="email" inputmode="email"
                  autocomplete="email" placeholder="you@example.com" required
                  aria-describedby="emailHelp emailErr">
-          <button class="btn btn--primary" type="submit">订阅</button>
+          <button class="btn btn--primary" type="submit">登记</button>
         </div>
         <p class="form__help" id="emailHelp">每月最多两封。随时可以退订。</p>
         <p class="form__err" id="emailErr" role="status" aria-live="polite"></p>
@@ -210,19 +266,20 @@
   <div class="foot__inner">
     <div class="foot__brand">
       <span class="brand__mark" aria-hidden="true"></span>
-      <span class="brand__text">RINGFALL</span>
-      <p class="foot__tag">RINGFALL 环陨 · 2027 冬季</p>
+      <span class="brand__text">制权 ZHIQUAN</span>
+      <p class="foot__tag">二次元现代战争 · 2027 冬季</p>
     </div>
     <nav class="foot__links" aria-label="页脚导航">
-      <a href="#world">世界观</a>
+      <a href="#world">世界</a>
       <a href="#play">玩法</a>
-      <a href="#factions">阵营</a>
+      <a href="#units">部队</a>
+      <a href="#operators">干员</a>
       <a href="#roadmap">路线图</a>
-      <a href="#subscribe">订阅</a>
+      <a href="https://github.com/flominfloden/zhiquan" rel="noopener">GitHub</a>
     </nav>
     <div class="foot__legal">
-      <p>© <span id="year">2026</span> RINGFALL. 保留所有权利。</p>
-      <p>域名 ringfall-site.pages.dev · 备案号 待填 · <a href="#top">回到顶部</a></p>
+      <p>© <span id="year">2026</span> 制权 ZHIQUAN. 保留所有权利。</p>
+      <p>网址 flominfloden.github.io/zhiquan · <a href="#top">回到顶部</a></p>
     </div>
   </div>
 </footer>
