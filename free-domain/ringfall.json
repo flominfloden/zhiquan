@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "你的GitHub用户名"
+  },
+  "records": {
+    "CNAME": "ringfall-site.pages.dev"
+  },
+  "proxied": true
+}
