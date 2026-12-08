@@ -1,0 +1,9 @@
+# 统一换行符：仓库里一律 LF，Windows 上检出也不转换，避免整文件误报改动
+* text=auto eol=lf
+
+# 二进制文件不做文本处理
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.woff2 binary
+*.zip binary
