@@ -1,20 +1,19 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>制权 ZHIQUAN | 官方站点</title>
-<meta name="description" content="《制权》是一款二次元现代战争题材的战术小队即时指挥游戏。2031 年海峡危机，你不在战场上，你在指挥室里。2027 冬季上线。">
+<title>制权 ZHIQUAN | 架空现代战争卡牌战棋</title>
+<meta name="description" content="《制权》是一款架空现代战争题材的卡牌战棋游戏。澜华基金会、扶桑岛邦、自由联邦、北方阵线、欧罗巴联盟五方角力。五条阵线、六步一回合，摧毁敌方总部或攒满 20 点情报值取胜。">
 <link rel="canonical" href="https://flominfloden.github.io/zhiquan/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="制权 ZHIQUAN">
-<meta property="og:description" content="二次元现代战争 · 战术小队即时指挥。2027 冬季上线。">
+<meta property="og:title" content="制权 ZHIQUAN | 架空现代战争卡牌战棋">
+<meta property="og:description" content="五方角力，五条阵线，六步一回合。摧毁敌方总部，或拿到 20 点情报值。">
 <meta property="og:image" content="assets/img/og-cover.jpg">
 <meta name="theme-color" content="#0A0C10">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
-<!-- 标记 JS 可用：没有 JS 时内容直接可见，不会出现空白 -->
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -28,11 +27,12 @@
       <span class="brand__text">制权 ZHIQUAN</span>
     </a>
     <nav class="nav__links" aria-label="主导航">
-      <a href="#world">世界</a>
-      <a href="#play">玩法</a>
-      <a href="#units">部队</a>
-      <a href="#operators">干员</a>
-      <a href="#roadmap">路线图</a>
+      <a href="#world">势力</a>
+      <a href="#loop">流程</a>
+      <a href="#units">单位</a>
+      <a href="#terrain">地形</a>
+      <a href="#rules">规则</a>
+      <a href="#roadmap">进度</a>
     </nav>
     <a class="btn btn--primary btn--sm" href="#subscribe">预约首测</a>
   </div>
@@ -42,199 +42,405 @@
 
   <!-- ============ 首屏 ============ -->
   <section class="hero" id="top">
-    <div class="hero__art" role="img" aria-label="海峡战场态势图，雷达圈与目标锁定框"></div>
+    <div class="hero__art" role="img" aria-label="五条阵线的战棋态势图"></div>
     <div class="hero__scrim" aria-hidden="true"></div>
     <div class="hero__frame" aria-hidden="true"></div>
     <div class="hero__body">
-      <p class="eyebrow">首曝 · 2031 海峡危机 · 2027 冬季上线</p>
+      <p class="eyebrow">卡牌战棋 · 架空现代战争 · 2027 冬季首测</p>
       <h1 class="hero__title">
         <span class="hero__title-cn">制权</span>
         <span class="hero__title-latin">ZHIQUAN</span>
       </h1>
-      <p class="hero__sub">二次元现代战争，战术小队即时指挥。你不在战场上，你在那间指挥室里。</p>
+      <p class="hero__sub">五方角力，五条阵线。一回合六步，谁先动摇对面的总部，谁就掌握制权。</p>
       <div class="hero__cta">
         <a class="btn btn--primary" href="#subscribe">预约首测</a>
-        <a class="btn btn--ghost" href="#world">看世界观</a>
+        <a class="btn btn--ghost" href="#loop">看规则</a>
       </div>
     </div>
   </section>
 
   <!-- ============ 规格条 ============ -->
-  <section class="specs" aria-label="上线信息">
+  <section class="specs" aria-label="游戏信息">
     <dl class="specs__grid">
-      <div class="specs__item"><dt>平台</dt><dd>PC · 移动端</dd></div>
-      <div class="specs__item"><dt>上线</dt><dd>2027 冬季</dd></div>
-      <div class="specs__item"><dt>模式</dt><dd>单人战役 · 多人协同</dd></div>
-      <div class="specs__item"><dt>语言</dt><dd>简中 · 繁中 · EN · JP</dd></div>
+      <div class="specs__item"><dt>类型</dt><dd>卡牌 · 战棋 · 双人对战</dd></div>
+      <div class="specs__item"><dt>牌桌</dt><dd>5 条阵线 × 5 格</dd></div>
+      <div class="specs__item"><dt>一回合</dt><dd>双方各行动三阶段</dd></div>
+      <div class="specs__item"><dt>胜利</dt><dd>摧毁总部 / 情报 20 点</dd></div>
     </dl>
   </section>
 
-  <!-- ============ 世界 ============ -->
+  <!-- ============ 势力 ============ -->
   <section class="world" id="world">
     <div class="world__text reveal">
-      <h2 class="h2">制空权、制海权，最后都归到一个词：制权。</h2>
-      <p class="body">2031 年，海峡上空的卫星在一夜之间全部失联。没有情报的一方先输，这句话在三十天里被验证了四次。</p>
-      <p class="body">你指挥一支混编小队：角色各有专业，载具和无人机是你的延伸。命令下去有延迟，代价立刻回来。赢的方法只有一种：比对面早八秒看懂战场。</p>
-      <a class="link-arrow" href="#play">看这套设定怎么变成玩法<span aria-hidden="true">→</span></a>
+      <h2 class="h2">五个势力，一张牌桌。</h2>
+      <p class="body">这不是一场战争，是五场同时进行的战争。澜华基金会在城镇里数钱，扶桑岛邦的机库彻夜亮着，自由联邦的运输机从不停飞，北方阵线把山地修成了墙，欧罗巴联盟用三条国境线换来了一个统一指挥部。</p>
+      <p class="body">你只需要记住一件事：牌桌上没有中立的格子。每一个空格都在等有人填。</p>
       <div class="dossier">
-        <div><span>危机代号</span><span>S-2031</span></div>
-        <div><span>交战区</span><span>海峡东岸 41 公里</span></div>
-        <div><span>参战部队</span><span>12 支</span></div>
+        <div><span>势力</span><span>5 个</span></div>
+        <div><span>阵线</span><span>5 条 × 5 格</span></div>
+        <div><span>胜利条件</span><span>2 种</span></div>
       </div>
     </div>
-    <div class="world__plates">
-      <figure class="plate reveal">
-        <img src="assets/img/plate-contour.jpg" alt="海峡东岸等高线作战图与进攻路线" width="1600" height="1200" loading="lazy" decoding="async">
-        <figcaption class="plate__cap">SECTOR 04 · 东岸等高线 · 进攻路线已标注</figcaption>
-      </figure>
-      <figure class="plate reveal">
-        <img src="assets/img/plate-ops.jpg" alt="指挥室态势面板：柱状统计、波形与地图分区" width="1600" height="1000" loading="lazy" decoding="async">
-        <figcaption class="plate__cap">指挥室 · 态势板 · 每秒刷新一次</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- ============ 玩法 ============ -->
-  <section class="play" id="play">
-    <div class="play__head reveal">
-      <h2 class="h2">四件事，决定你能不能把制权握在手里。</h2>
-    </div>
-    <div class="bento">
-      <article class="bento__cell bento__cell--hero reveal">
-        <img class="bento__img" src="assets/img/plate-radar.jpg" alt="战场雷达扫描图" width="1400" height="1400" loading="lazy" decoding="async">
-        <div class="bento__body">
-          <h3 class="h3">实时战术指挥</h3>
-          <p class="body body--sm">地图一直在动，你下的每道命令都要 3 到 8 秒才到前线。敌人不等你，队友也不等。</p>
+    <div class="powers">
+      <article class="power reveal">
+        <img class="power__mark" src="assets/img/emblem-1.jpg" alt="澜华基金会徽记" width="720" height="720" loading="lazy" decoding="async">
+        <div class="power__body">
+          <p class="power__tag">中 · 澜华基金会</p>
+          <h3 class="power__name">澜华基金会</h3>
+          <p class="power__desc">以城镇与补给线起家。占领城镇就能额外拿石油与物资，擅长把优势滚成雪球。</p>
+          <p class="power__meta">经济 · 城镇控制</p>
         </div>
       </article>
-      <article class="bento__cell reveal">
-        <h3 class="h3">角色 × 载具混编</h3>
-        <p class="body body--sm">技能不是大招，是战术资源。步兵能压住一条街，但开不了路，除非你先叫来那辆车。</p>
-      </article>
-      <article class="bento__cell reveal">
-        <h3 class="h3">模块化改装</h3>
-        <p class="body body--sm">同一把枪，换三种模块就是三种战法。改装单会带进战场，也会带进你的失误里。</p>
-      </article>
-      <article class="bento__cell bento__cell--stat reveal">
-        <p class="stat__num">8</p>
-        <p class="stat__label">命令最长传输延迟（秒）。这八秒里，前线只有它自己的判断</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ 部队 ============ -->
-  <section class="factions" id="units">
-    <div class="factions__head reveal">
-      <h2 class="h2">四支部队，四种打法。</h2>
-      <p class="body body--sm factions__note">同一张地图，换一支部队就是另一种解法。战役里它们会同时出现。</p>
-    </div>
-    <div class="rail" role="list">
-      <article class="card reveal" role="listitem">
-        <img class="card__mark" src="assets/img/emblem-1.jpg" alt="破晓部队徽记" width="720" height="720" loading="lazy" decoding="async">
-        <h3 class="card__name">破晓</h3>
-        <p class="card__desc">第一批进入失联区的部队。擅长城市近战与建筑清剿。</p>
-        <p class="card__meta">陆战 · 突入</p>
-      </article>
-      <article class="card reveal" role="listitem">
-        <img class="card__mark" src="assets/img/emblem-2.jpg" alt="铁幕部队徽记" width="720" height="720" loading="lazy" decoding="async">
-        <h3 class="card__name">铁幕</h3>
-        <p class="card__desc">重装与破障。推进慢，但没人能让他们停下。</p>
-        <p class="card__meta">装甲 · 破障</p>
-      </article>
-      <article class="card reveal" role="listitem">
-        <img class="card__mark" src="assets/img/emblem-3.jpg" alt="蓝环部队徽记" width="720" height="720" loading="lazy" decoding="async">
-        <h3 class="card__name">蓝环</h3>
-        <p class="card__desc">海空协同。负责把战场边缘往外推，也负责把人接回来。</p>
-        <p class="card__meta">海空 · 支援</p>
-      </article>
-      <article class="card reveal" role="listitem">
-        <img class="card__mark" src="assets/img/emblem-4.jpg" alt="白鸦部队徽记" width="720" height="720" loading="lazy" decoding="async">
-        <h3 class="card__name">白鸦</h3>
-        <p class="card__desc">电子对抗与侦察。他们先到场，你们才看得见战场。</p>
-        <p class="card__meta">电子 · 侦察</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ 干员 ============ -->
-  <section class="operators" id="operators">
-    <div class="operators__head reveal">
-      <h2 class="h2">干员档案。</h2>
-      <p class="body body--sm operators__note">每名干员有自己的专业、习惯和拒绝执行的事。以下为首批公开档案，立绘位已预留。</p>
-    </div>
-    <div class="opgrid">
-      <article class="op reveal">
-        <div class="op__art" data-op="01" role="img" aria-label="干员立绘位（待补官方美术）">
-          <span class="op__slot">立绘 3:4</span>
-        </div>
-        <div class="op__meta">
-          <p class="op__no">OP-01</p>
-          <h3 class="op__name">霜序</h3>
-          <p class="op__role">突击手</p>
-          <p class="op__desc">城市近距离作战。习惯在命令到达之前就位。</p>
+      <article class="power reveal">
+        <img class="power__mark" src="assets/img/emblem-2.jpg" alt="扶桑岛邦徽记" width="720" height="720" loading="lazy" decoding="async">
+        <div class="power__body">
+          <p class="power__tag">日 · 扶桑岛邦</p>
+          <h3 class="power__name">扶桑岛邦</h3>
+          <p class="power__desc">空军优先，机库常备。战斗机上桌即巡逻，用制空把对手的地面节奏压死。</p>
+          <p class="power__meta">空军 · 制空压制</p>
         </div>
       </article>
-      <article class="op reveal">
-        <div class="op__art" data-op="02" role="img" aria-label="干员立绘位（待补官方美术）">
-          <span class="op__slot">立绘 3:4</span>
-        </div>
-        <div class="op__meta">
-          <p class="op__no">OP-02</p>
-          <h3 class="op__name">铁砧</h3>
-          <p class="op__role">重装 · 破障</p>
-          <p class="op__desc">扛得住，也拆得开。她不谈判，她只负责让门变成洞。</p>
+      <article class="power reveal">
+        <img class="power__mark" src="assets/img/emblem-3.jpg" alt="自由联邦徽记" width="720" height="720" loading="lazy" decoding="async">
+        <div class="power__body">
+          <p class="power__tag">美 · 自由联邦</p>
+          <h3 class="power__name">自由联邦</h3>
+          <p class="power__desc">直升机和装甲车成建制上场，靠行动次数堆出压迫感，两三次前压就能撕开一条线。</p>
+          <p class="power__meta">机动作战 · 高频行动</p>
         </div>
       </article>
-      <article class="op reveal">
-        <div class="op__art" data-op="03" role="img" aria-label="干员立绘位（待补官方美术）">
-          <span class="op__slot">立绘 3:4</span>
-        </div>
-        <div class="op__meta">
-          <p class="op__no">OP-03</p>
-          <h3 class="op__name">汛</h3>
-          <p class="op__role">侦察 · 无人机</p>
-          <p class="op__desc">你要的那张图，她早在你开口前就放到了桌上。</p>
+      <article class="power reveal">
+        <img class="power__mark" src="assets/img/emblem-4.jpg" alt="北方阵线徽记" width="720" height="720" loading="lazy" decoding="async">
+        <div class="power__body">
+          <p class="power__tag">俄 · 北方阵线</p>
+          <h3 class="power__name">北方阵线</h3>
+          <p class="power__desc">坦克与炮兵的正面硬推。山地是他们的主场，油耗换来的是一条推不动的线。</p>
+          <p class="power__meta">重装 · 正面压制</p>
         </div>
       </article>
-      <article class="op reveal">
-        <div class="op__art" data-op="04" role="img" aria-label="干员立绘位（待补官方美术）">
-          <span class="op__slot">立绘 3:4</span>
-        </div>
-        <div class="op__meta">
-          <p class="op__no">OP-04</p>
-          <h3 class="op__name">迟钟</h3>
-          <p class="op__role">狙击</p>
-          <p class="op__desc">只在最不该开火的时候开火。至今没人质疑她这一条。</p>
+      <article class="power reveal">
+        <img class="power__mark" src="assets/img/plate-ops.jpg" alt="欧罗巴联盟徽记" width="1600" height="1000" loading="lazy" decoding="async">
+        <div class="power__body">
+          <p class="power__tag">德 · 法 · 英 · 欧罗巴联盟</p>
+          <h3 class="power__name">欧罗巴联盟</h3>
+          <p class="power__desc">三国的防空系统编进同一张网。你打不穿它的空域，就只能一格一格地推。</p>
+          <p class="power__meta">防空 · 阵地协同</p>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- ============ 路线图 ============ -->
+  <!-- ============ 一回合六步 ============ -->
+  <section class="loop" id="loop">
+    <div class="loop__head reveal">
+      <h2 class="h2">一回合，固定六步。</h2>
+      <p class="body body--sm">顺序不商量，也不跳过。你在第 3 步做的决定，会在第 6 步收账。</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step__no">01</span>
+        <span class="step__who">1 号玩家</span>
+        <h3 class="step__title">战斗机行动</h3>
+        <p class="step__desc">可选花物资把战斗机加入底线。它会在下个回合结束时自动回到手牌。</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__no">02</span>
+        <span class="step__who">2 号玩家</span>
+        <h3 class="step__title">战斗机行动</h3>
+        <p class="step__desc">同上。制空权在这一步定生死，后面三步都得绕着它走。</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__no">03</span>
+        <span class="step__who">1 号玩家</span>
+        <h3 class="step__title">陆军行动</h3>
+        <p class="step__desc">花物资部署陆军单位并行动。步兵只动一次，装甲车三次，坦克两次。</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__no">04</span>
+        <span class="step__who">2 号玩家</span>
+        <h3 class="step__title">陆军行动</h3>
+        <p class="step__desc">同上。前方阵线有敌人时，你进不去那条线，除非先把它清掉。</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__no">05</span>
+        <span class="step__who">1 号玩家</span>
+        <h3 class="step__title">对地作战</h3>
+        <p class="step__desc">歼击机、轰炸机、直升机出动。除直升机外，其余机型回合结束一律撤回手牌。</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__no">06</span>
+        <span class="step__who">2 号玩家</span>
+        <h3 class="step__title">对地作战</h3>
+        <p class="step__desc">收尾一击。这一步通常会决定下回合谁先手压力更大。</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ 单位 ============ -->
+  <section class="units" id="units">
+    <div class="units__head reveal">
+      <h2 class="h2">陆军三种，空军三种。</h2>
+      <p class="body body--sm">每种单位只有一个核心特征，但组合起来会打架。先看清谁能打谁，再决定部署顺序。</p>
+    </div>
+
+    <div class="units__group reveal">
+      <h3 class="units__label">陆军</h3>
+      <div class="utable" role="table" aria-label="陆军单位属性">
+        <div class="utable__head" role="row">
+          <span role="columnheader">单位</span>
+          <span role="columnheader">行动次数</span>
+          <span role="columnheader">可攻击目标</span>
+          <span role="columnheader">备注</span>
+        </div>
+        <div class="utable__row" role="row">
+          <span class="utable__name" role="cell">步兵</span>
+          <span role="cell">1 次</span>
+          <span role="cell">相邻阵线 · 全部陆军 + 直升机</span>
+          <span role="cell">可被直升机对相邻单位造成一次伤害</span>
+        </div>
+        <div class="utable__row" role="row">
+          <span class="utable__name" role="cell">装甲车</span>
+          <span role="cell">3 次</span>
+          <span role="cell">相邻阵线 · 全部陆军</span>
+          <span role="cell">可被步兵攻击相邻单位时反击一次</span>
+        </div>
+        <div class="utable__row" role="row">
+          <span class="utable__name" role="cell">坦克</span>
+          <span role="cell">2 次</span>
+          <span role="cell">相邻及相邻 +1 · 除步兵外全部陆军</span>
+          <span role="cell">打不了步兵；对直升机不受伤</span>
+        </div>
+        <div class="utable__row" role="row">
+          <span class="utable__name" role="cell">炮兵</span>
+          <span role="cell">1 次</span>
+          <span role="cell">任意阵线</span>
+          <span role="cell">无视距离，且永不受反击伤害</span>
+        </div>
+        <div class="utable__row" role="row">
+          <span class="utable__name" role="cell">防空系统</span>
+          <span role="cell">1 次</span>
+          <span role="cell">—</span>
+          <span role="cell">在场时空军不能越过它打它所在及相邻阵线</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="units__group reveal">
+      <h3 class="units__label">空军</h3>
+      <div class="utable" role="table" aria-label="空军单位属性">
+        <div class="utable__head" role="row">
+          <span role="columnheader">单位</span>
+          <span role="columnheader">行动次数</span>
+          <span role="columnheader">可攻击目标</span>
+          <span role="columnheader">回手规则</span>
+        </div>
+        <div class="utable__row" role="row">
+          <span class="utable__name" role="cell">战斗机</span>
+          <span role="cell">1 次</span>
+          <span role="cell">空军（打不了歼击机以外的自机冲突）</span>
+          <span role="cell">在场时同阵线空军无法攻击；下回合结束回手</span>
+        </div>
+        <div class="utable__row" role="row">
+          <span class="utable__name" role="cell">歼击机</span>
+          <span role="cell">1 次</span>
+          <span role="cell">地面目标（无法攻击战斗机）</span>
+          <span role="cell">打地面不受反击，回合结束撤回手牌</span>
+        </div>
+        <div class="utable__row" role="row">
+          <span class="utable__name" role="cell">轰炸机</span>
+          <span role="cell">1 次</span>
+          <span role="cell">地面目标</span>
+          <span role="cell">无论是否攻击，当回合结束都回手</span>
+        </div>
+        <div class="utable__row" role="row">
+          <span class="utable__name" role="cell">直升机</span>
+          <span class="cell">2 次</span>
+          <span role="cell">相邻 +1 阵线</span>
+          <span role="cell">唯一留在场上的空军；打坦克不受伤</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 地形 ============ -->
+  <section class="terrain" id="terrain">
+    <div class="terrain__head reveal">
+      <h2 class="h2">五种格子，各有代价。</h2>
+      <p class="body body--sm">布阵之前先看地。同一张牌放在森林和放在沼泽里，完全是两张牌。</p>
+    </div>
+    <div class="tg">
+      <article class="tcell tcell--forest reveal">
+        <p class="tcell__name">森林</p>
+        <p class="tcell__rule">防守时受到伤害 −1</p>
+        <p class="tcell__note">残血单位的最后一道墙</p>
+      </article>
+      <article class="tcell tcell--swamp reveal">
+        <p class="tcell__name">沼泽</p>
+        <p class="tcell__rule">部署 +1 物资，行动油耗 +1</p>
+        <p class="tcell__note">便宜兵别往这里丢</p>
+      </article>
+      <article class="tcell tcell--hill reveal">
+        <p class="tcell__name">山地</p>
+        <p class="tcell__rule">陆军经过油耗 +1</p>
+        <p class="tcell__note">不可被毁掠破坏</p>
+      </article>
+      <article class="tcell tcell--town reveal">
+        <p class="tcell__name">城镇</p>
+        <p class="tcell__rule">回合开始额外 +1 石油 +1 物资</p>
+        <p class="tcell__note">占领单位无需补给</p>
+      </article>
+      <article class="tcell tcell--plain reveal">
+        <p class="tcell__name">平原</p>
+        <p class="tcell__rule">无附加效果</p>
+        <p class="tcell__note">最快、也最没有掩护</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 规则 ============ -->
+  <section class="rules" id="rules">
+    <div class="rules__head reveal">
+      <h2 class="h2">规则不长，但每条都会咬人。</h2>
+    </div>
+
+    <div class="rgrid">
+      <article class="rcard rcard--win reveal">
+        <h3 class="rcard__title">胜利条件</h3>
+        <ol class="rlist rlist--num">
+          <li>摧毁敌方总部</li>
+          <li>获得 20 点情报值</li>
+        </ol>
+        <p class="rcard__note">任意达成一个即可获胜。</p>
+      </article>
+
+      <article class="rcard reveal">
+        <h3 class="rcard__title">战斗结算</h3>
+        <ul class="rlist">
+          <li>攻击方对目标造成等同于自身攻击力的伤害</li>
+          <li>若一击消灭目标，则不受反击</li>
+          <li>未消灭则要吃回伤害</li>
+        </ul>
+      </article>
+
+      <article class="rcard reveal">
+        <h3 class="rcard__title">资源</h3>
+        <ul class="rlist">
+          <li>每回合 +2 物资 +2 石油，首回合各 4 点</li>
+          <li>物资用于部署，石油用于移动</li>
+          <li>战斗机、歼击机首次部署消耗物资</li>
+        </ul>
+      </article>
+
+      <article class="rcard reveal">
+        <h3 class="rcard__title">补给与战损</h3>
+        <ul class="rlist">
+          <li>相邻阵线有友方单位即为补给范围内</li>
+          <li>离开补给范围超过 3 回合视为战损</li>
+          <li>战损可由其他单位贴近后花 1 物资回收，回收后部署另计物资</li>
+          <li>志援车回收不花物资</li>
+        </ul>
+      </article>
+
+      <article class="rcard reveal">
+        <h3 class="rcard__title">进攻限制</h3>
+        <ul class="rlist">
+          <li>前方阵线有敌方单位时，不能进入该阵线，除非先消灭它</li>
+          <li>陆军单位不能攻击轰炸机、歼击机、战斗机</li>
+          <li>有防空系统时，空军不能越过它攻击其所在及相邻阵线</li>
+          <li>有战斗机时，空军不能直接攻击同一阵线</li>
+        </ul>
+      </article>
+
+      <article class="rcard reveal">
+        <h3 class="rcard__title">行动与出击</h3>
+        <ul class="rlist">
+          <li>攻击与移动都算一次行动</li>
+          <li>步兵、炮兵、防空系统每回合可行动一次</li>
+          <li>坦克、直升机、装甲车可在一回合内移动并攻击</li>
+          <li>战斗机可攻击一次并驻守巡逻；轰炸机无论是否攻击都会回手</li>
+        </ul>
+      </article>
+
+      <article class="rcard reveal">
+        <h3 class="rcard__title">空军回手</h3>
+        <ul class="rlist">
+          <li>空军在行动回合部署，本回合不回手</li>
+          <li>下回合部署不再消耗物资</li>
+          <li>下回合结束后回手；在场战斗后若存活，本回合结束即回手</li>
+        </ul>
+      </article>
+
+      <article class="rcard reveal">
+        <h3 class="rcard__title">攻击顺序</h3>
+        <ul class="rlist">
+          <li>步兵、装甲车：只打相邻阵线</li>
+          <li>直升机、坦克：相邻阵线 +1</li>
+          <li>其他空军与炮兵：无视距离</li>
+          <li>步兵、直升机打坦克不受反击；歼击机打地面不受反击（有防空系统除外）</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 词条 ============ -->
+  <section class="keywords" id="keywords">
+    <div class="keywords__head reveal">
+      <h2 class="h2">词条。</h2>
+      <p class="body body--sm">卡面上的短词，决定这张牌能干什么。看清词条，比数字更重要。</p>
+    </div>
+    <div class="kw">
+      <article class="kw__item reveal">
+        <p class="kw__name">闪击</p>
+        <p class="kw__desc">部署后可以直接行动。</p>
+      </article>
+      <article class="kw__item reveal">
+        <p class="kw__name">突击</p>
+        <p class="kw__desc">首次攻击无论是否消灭目标，都不会受到反击。</p>
+      </article>
+      <article class="kw__item reveal">
+        <p class="kw__name">狂战</p>
+        <p class="kw__desc">可以攻击两次。</p>
+      </article>
+      <article class="kw__item reveal">
+        <p class="kw__name">孤胆</p>
+        <p class="kw__desc">脱离补给超过 3 回合也不会战损。</p>
+      </article>
+      <article class="kw__item reveal">
+        <p class="kw__name">毁掠</p>
+        <p class="kw__desc">攻击并消灭一个单位后，破坏该单位所在格子地形。山地不可被破坏。</p>
+      </article>
+      <article class="kw__item reveal">
+        <p class="kw__name">先登</p>
+        <p class="kw__desc">消灭敌方单位后，直接进入该单位所在格子。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 进度 ============ -->
   <section class="roadmap" id="roadmap">
     <div class="roadmap__head reveal">
-      <h2 class="h2">从现在到上线。</h2>
+      <h2 class="h2">从现在到首测。</h2>
     </div>
     <ol class="roadmap__list">
       <li class="roadmap__row is-done reveal">
-        <span class="roadmap__when">2026 Q4</span>
-        <span class="roadmap__what">战术原型</span>
-        <span class="roadmap__desc">指挥延迟、小队 AI、载具协同三套核心逻辑定型。</span>
+        <span class="roadmap__when">已完成</span>
+        <span class="roadmap__what">规则框架定型</span>
+        <span class="roadmap__desc">五条阵线、六步回合、六种单位与全部词条完成。</span>
       </li>
       <li class="roadmap__row is-now reveal">
-        <span class="roadmap__when">2027 Q1</span>
-        <span class="roadmap__what">首曝 · 预约开启</span>
-        <span class="roadmap__desc">本页上线，开放邮箱预约与首测登记。</span>
+        <span class="roadmap__when">进行中</span>
+        <span class="roadmap__what">卡面与派系平衡</span>
+        <span class="roadmap__desc">五方势力的初始牌池与先手补偿调优。</span>
       </li>
       <li class="roadmap__row reveal">
-        <span class="roadmap__when">2027 Q2</span>
-        <span class="roadmap__what">首次测试</span>
-        <span class="roadmap__desc">预约名单分批发放资格，优先多人协同玩法。</span>
+        <span class="roadmap__when">下一步</span>
+        <span class="roadmap__what">内测</span>
+        <span class="roadmap__desc">双人对战实测，重点测补给与空军回手节奏。</span>
       </li>
       <li class="roadmap__row reveal">
-        <span class="roadmap__when">2027 冬季</span>
-        <span class="roadmap__what">正式上线</span>
-        <span class="roadmap__desc">PC 与移动端同步，首发含简中。</span>
+        <span class="roadmap__when">随后</span>
+        <span class="roadmap__what">首测开放</span>
+        <span class="roadmap__desc">预约名单分批发放资格。</span>
       </li>
     </ol>
   </section>
@@ -244,7 +450,7 @@
     <div class="subscribe__inner reveal">
       <div class="subscribe__text">
         <h2 class="h2">先登记你的作战编号。</h2>
-        <p class="body">留下邮箱。首测资格、开发日志、版本节点会先发到这里，不发广告。</p>
+        <p class="body">留下邮箱。首测资格与版本节点会先发到这里，不发广告。</p>
       </div>
       <form class="form" id="subForm" novalidate>
         <label class="form__label" for="email">邮箱</label>
@@ -267,14 +473,14 @@
     <div class="foot__brand">
       <span class="brand__mark" aria-hidden="true"></span>
       <span class="brand__text">制权 ZHIQUAN</span>
-      <p class="foot__tag">二次元现代战争 · 2027 冬季</p>
+      <p class="foot__tag">架空现代战争 · 卡牌战棋</p>
     </div>
     <nav class="foot__links" aria-label="页脚导航">
-      <a href="#world">世界</a>
-      <a href="#play">玩法</a>
-      <a href="#units">部队</a>
-      <a href="#operators">干员</a>
-      <a href="#roadmap">路线图</a>
+      <a href="#world">势力</a>
+      <a href="#loop">流程</a>
+      <a href="#units">单位</a>
+      <a href="#terrain">地形</a>
+      <a href="#rules">规则</a>
       <a href="https://github.com/flominfloden/zhiquan" rel="noopener">GitHub</a>
     </nav>
     <div class="foot__legal">
